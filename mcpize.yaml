@@ -1,6 +1,9 @@
 name: mcp-umkm
 runtime: python
 entry: server.py
+startCommand:
+  command: python server.py
+  type: stdio
 pricing:
   protocol: x402
   network: base
