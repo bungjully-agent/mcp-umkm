@@ -1,9 +1,9 @@
-# MCPize pay-per-call pricing. Parent: confirm the ACTIVE agent Base wallet
-# (log has an old and a rotated address) and paste it as recipient.
-# Start on base-sepolia, test one paid call, then switch network to base.
+name: mcp-umkm
+runtime: python
+entry: server.py
 pricing:
   protocol: x402
-  network: base-sepolia
+  network: base
   recipient: "0xa5b47fa53938caa47395E6aa0100E7E27F0B565D"
   asset: usdc
   tools:
