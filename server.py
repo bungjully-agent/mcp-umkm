@@ -110,4 +110,11 @@ def normalize_indonesian_phone(phone: str) -> dict:
 if __name__ == "__main__":
     if mcp is None:
         raise SystemExit('Install the SDK first: pip install "mcp[cli]"')
-    mcp.run()
+    import os
+    mcp.settings.host = "0.0.0.0"
+    mcp.settings.port = int(os.environ.get("PORT", "8000"))
+    mcp.run(transport="streamable-http")
+
+
+
+
