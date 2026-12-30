@@ -3,7 +3,7 @@ runtime: python
 entry: server.py
 startCommand:
   command: python3 server.py
-  type: stdio
+  type: http
 pricing:
   protocol: x402
   network: base
